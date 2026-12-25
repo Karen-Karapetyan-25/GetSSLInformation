@@ -3,4 +3,4 @@ A Bash script that scans a specified directory for .pem certificates, decodes th
 
 How to us.
 chmod +x domainfinder.sh
-./domainfinder.sh  <domain> 
+./cert-analyzer.sh  /path/to/certs 
